@@ -70,6 +70,10 @@ dotnet publish -c Release -o publish -p:DebugType=None
 
 This creates a self-contained `publish\C64SpriteWorkbench.exe` for Windows x64. See [Build and verification](GUIDE.md#build-and-verification) for the optional integration checks and required test files.
 
-## Related project
+## License
 
-[SpriteMate by Esshahn](https://github.com/Esshahn/spritemate) is a browser-based C64 sprite editor and served as a reference for this README.
+Copyright © 2026 Lenu. Licensed under the [MIT License](LICENSE).
+
+---
+
+Coded with ❤️ by **Lenu**
